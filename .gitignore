@@ -1,0 +1,19 @@
+target/
+*.iml
+.idea/
+.vscode/
+.classpath
+.project
+.settings/
+.DS_Store
+Thumbs.db
+
+# logs
+*.log
+
+# Maven wrapper / mvnd local config (optional)
+.mvn/wrapper/
+
+# Tooling/IDE folders (optional)
+.windsurf/
+.codeium/
